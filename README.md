@@ -1,38 +1,60 @@
-# Aloha Cocktail
+# Aloha Cocktail 🍍
 
 An immersive, high-performance scrollytelling landing page and e-commerce experience for a premium pineapple cocktail brand, built with Next.js and React.
 
-## Getting Started
+## 🌟 Sneak Peek
 
-First, run the development server:
+Here are some frames from the scrollytelling experience:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<div align="center">
+  <img src="public/sequence/ezgif-frame-001.jpg" width="30%" alt="Frame 1"/>
+  <img src="public/sequence/ezgif-frame-100.jpg" width="30%" alt="Frame 100"/>
+  <img src="public/sequence/ezgif-frame-200.jpg" width="30%" alt="Frame 200"/>
+</div>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📖 About The Project
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Aloha Cocktail** is designed to push the boundaries of modern web design, offering a fluid and engaging 60fps scrollytelling journey. As the user scrolls, the page smoothly animates through a sequence of high-quality photorealistic frames, creating a cinematic experience that highlights the premium quality of the pineapple cocktail. This project demonstrates advanced frontend techniques, combining performance optimization with stunning visual aesthetics.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### ✨ Key Features
+- **Scrollytelling:** Seamless 60fps animation sequence driven by user scroll interactions.
+- **Premium Aesthetics:** Sophisticated dark mode interfaces, vibrant accents, and smooth typography.
+- **High Performance:** Preloaded sequence frames for zero-lag rendering onto an HTML5 Canvas.
+- **Engaging UI/UX:** Smooth micro-animations and interactive explore views.
 
-## Learn More
+## 🛠️ Built With
 
-To learn more about Next.js, take a look at the following resources:
+- [Next.js](https://nextjs.org/)
+- [React](https://reactjs.org/)
+- [Framer Motion](https://www.framer.com/motion/)
+- [Tailwind CSS](https://tailwindcss.com/)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Follow these simple instructions to get a local copy of the project up and running.
 
-## Deploy on Vercel
+### Prerequisites
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Ensure you have Node.js and npm (or your preferred package manager) installed.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Installation
+
+1. Install dependencies
+   ```bash
+   npm install
+   # or yarn install / pnpm install / bun install
+   ```
+
+2. Start the development server
+   ```bash
+   npm run dev
+   # or yarn dev / pnpm dev / bun dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) with your browser to experience the scrollytelling journey.
+
+## 🎨 Project Structure
+
+- `app/`: Next.js App Router for page layouts and routes navigation mapping.
+- `components/`: Modular React components including the main `AlohaCocktailCanvas` scrollytelling engine.
+- `public/sequence/`: Contains the high-fidelity pre-rendered image sequence frames used for the cinematic scroll effect.

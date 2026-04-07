@@ -103,17 +103,20 @@ function BeatOverlay({
         </h2>
         <p className="beat-subtitle">{beat.subtitle}</p>
         {beat.cta && (
-          <Link href="/explore" passHref legacyBehavior>
-            <motion.a
+          <motion.div
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.97 }}
+            style={{ display: "inline-block" }}
+          >
+            <Link
+              href="/explore"
               className="cta-button"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
               style={{ textDecoration: "none", pointerEvents: "auto", display: "inline-flex" }}
             >
               Explore Now
               <span className="cta-button-arrow">→</span>
-            </motion.a>
-          </Link>
+            </Link>
+          </motion.div>
         )}
       </div>
     </motion.div>
