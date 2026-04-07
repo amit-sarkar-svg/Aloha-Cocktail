@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aloha Cocktail
+
+An immersive, high-performance scrollytelling landing page and e-commerce experience for a premium pineapple cocktail brand, built with Next.js and React.
 
 ## Getting Started
 
